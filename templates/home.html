@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h1> Welcometo my Home</h1>
+
+
+{% for i in Product1 %}
+<a href="{% url 'pname' i.id%}"><h3>{{i.name}}</h3></a>
+{{i.price}}
+{% endfor%}
+</body>
+</html>
